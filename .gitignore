@@ -18,9 +18,8 @@ env/
 *.onnx
 
 # Datasets
-data/
-datasets/
-
+/data/
+/datasets/
 # Secrets
 .env
 
